@@ -65,3 +65,22 @@ Optimización de componentes frontend/backend y procedimientos almacenados en Ma
 ## 3. Inteligencia Artificial y Automatización
 **2024 – 2026**  
 - **LLMs locales y prototipos funcionales:** Configuración y operación de modelos de lenguaje en entornos locales (**LM Studio** y **Ollama**) para desarrollo privado y eficiente, junto con prototipos ágiles como chatbots funcionales y un sistema para evaluar a estudiantes de colegio en diversas materias.
+
+---
+
+## 4. Vista previa temporal (Nuevas capturas por clasificar)
+
+### 1. Captura 2026-12-23 093035
+![Nueva captura 1](./assets/Captura%20de%20pantalla%202026-12-23%20093035.png)
+
+### 2. Captura 2026-12-23 093103
+![Nueva captura 2](./assets/Captura%20de%20pantalla%202026-12-23%20093103.png)
+
+### 3. Captura 2026-12-23 093125
+![Nueva captura 3](./assets/Captura%20de%20pantalla%202026-12-23%20093125.png)
+
+### 4. Captura 2026-12-23 093144
+![Nueva captura 4](./assets/Captura%20de%20pantalla%202026-12-23%20093144.png)
+
+### 5. Captura 2026-12-23 093156
+![Nueva captura 5](./assets/Captura%20de%20pantalla%202026-12-23%20093156.png)
