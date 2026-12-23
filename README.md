@@ -1,65 +1,67 @@
-# Portafolio de Proyectos — Samuel Rodríguez
+# Samuel Rodríguez Quitián — Portafolio Técnico
 
-Vista previa temporal de capturas para organizar y conectar con mi CV.
+Desarrollador Full Stack e Ingeniero de Sistemas en formación (8.° semestre), enfocado en **alta velocidad de desarrollo**, **arquitectura modular**, **rendimiento** y flujos de trabajo asistidos por IA.
+
+> **Nota:** Varios proyectos empresariales y personales se encuentran en repositorios privados por confidencialidad. En este perfil se presenta el resumen técnico y evidencia visual de los más relevantes.
 
 ---
 
-### 1. Captura 2025-04-10 163746
-![Captura 1](./assets/Captura%20de%20pantalla%202025-04-10%20163746.png)
+## 1. Experiencia en QINTESS COLOMBIA S.A.S. (Aprendiz SENA)
+**15 dic 2025 – 15 jun 2026** • Contrato de aprendizaje (6 meses certificados)  
+**Stack:** Angular (v20 Standalone) • Java 21 (Javalin 5) • MariaDB
 
-### 2. Captura 2025-04-12 093448
-![Captura 2](./assets/Captura%20de%20pantalla%202025-04-12%20093448.png)
+### AMS Elevated (Evolución de Timesheet)
+Ampliación de la base de Timesheet con módulos de gestión de incidentes, solicitudes de servicio, requerimientos y actividades, integrando tableros Kanban, monitoreo de SLA, bitácora de eventos e internacionalización (i18n).
 
-### 3. Captura 2025-04-12 094954
-![Captura 3](./assets/Captura%20de%20pantalla%202025-04-12%20094954.png)
+![AMS Elevated - Vista principal 1](./assets/Captura%20de%20pantalla%202026-06-16%20111122.png)
+![AMS Elevated - Vista principal 2](./assets/Captura%20de%20pantalla%202026-06-16%20111211.png)
 
-### 4. Captura 2026-06-16 111122
-![Captura 4](./assets/Captura%20de%20pantalla%202026-06-16%20111122.png)
+<details>
+<summary><b>Ver más capturas de AMS Elevated (14 vistas adicionales)</b></summary>
+<br/>
 
-### 5. Captura 2026-06-16 111211
-![Captura 5](./assets/Captura%20de%20pantalla%202026-06-16%20111211.png)
+![AMS Elevated 3](./assets/Captura%20de%20pantalla%202026-06-16%20111230%20(1).png)
+![AMS Elevated 4](./assets/Captura%20de%20pantalla%202026-06-16%20111239.png)
+![AMS Elevated 5](./assets/Captura%20de%20pantalla%202026-06-16%20111248.png)
+![AMS Elevated 6](./assets/Captura%20de%20pantalla%202026-06-16%20111255.png)
+![AMS Elevated 7](./assets/Captura%20de%20pantalla%202026-06-16%20111301.png)
+![AMS Elevated 8](./assets/Captura%20de%20pantalla%202026-06-16%20111320.png)
+![AMS Elevated 9](./assets/Captura%20de%20pantalla%202026-06-16%20111325.png)
+![AMS Elevated 10](./assets/Captura%20de%20pantalla%202026-06-16%20111341.png)
+![AMS Elevated 11](./assets/Captura%20de%20pantalla%202026-06-16%20111354.png)
+![AMS Elevated 12](./assets/Captura%20de%20pantalla%202026-06-16%20111404.png)
+![AMS Elevated 13](./assets/Captura%20de%20pantalla%202026-06-16%20111419.png)
+![AMS Elevated 14](./assets/Captura%20de%20pantalla%202026-06-16%20111503.png)
+![AMS Elevated 15](./assets/Captura%20de%20pantalla%202026-06-16%20111514.png)
+![AMS Elevated 16](./assets/Captura%20de%20pantalla%202026-06-16%20111652.png)
 
-### 6. Captura 2026-06-16 111230 (1)
-![Captura 6](./assets/Captura%20de%20pantalla%202026-06-16%20111230%20(1).png)
+</details>
 
-### 7. Captura 2026-06-16 111230
-![Captura 7](./assets/Captura%20de%20pantalla%202026-06-16%20111230.png)
+### Timesheet (Registro y aprobación de horas)
+Evolución y mantenimiento de la plataforma corporativa de tiempos, implementando nuevas funcionalidades, optimizando el frontend y automatizando procesos operativos mediante plantillas de Excel.
 
-### 8. Captura 2026-06-16 111239
-![Captura 8](./assets/Captura%20de%20pantalla%202026-06-16%20111239.png)
+### Gestión de Oportunidades (Aplicación independiente)
+Desarrollo de una aplicación para el área comercial orientada al seguimiento de oportunidades de venta con estructura jerárquica `Cliente → Proyecto → Oportunidad`, gestión por estados e historial de seguimiento.
 
-### 9. Captura 2026-06-16 111248
-![Captura 9](./assets/Captura%20de%20pantalla%202026-06-16%20111248.png)
+### Refactorización y base de datos
+Optimización de componentes frontend/backend y procedimientos almacenados en MariaDB para mejorar el rendimiento, la mantenibilidad y la escalabilidad de las tres aplicaciones.
 
-### 10. Captura 2026-06-16 111255
-![Captura 10](./assets/Captura%20de%20pantalla%202026-06-16%20111255.png)
+---
 
-### 11. Captura 2026-06-16 111301
-![Captura 11](./assets/Captura%20de%20pantalla%202026-06-16%20111301.png)
+## 2. GestionA — Sistema Web de Gestión de Cultivos Agrícolas (SENA)
+**2023 – 2025** • Proyecto Etapa Lectiva • Desarrollador Full Stack (equipo remoto de 7 personas bajo Scrum)  
+**Stack:** React • Vite • Node.js • Express • PostgreSQL • Vitest • Docker • Figma
 
-### 12. Captura 2026-06-16 111320
-![Captura 12](./assets/Captura%20de%20pantalla%202026-06-16%20111320.png)
+- **Arquitectura y stack full-stack:** Diseño e implementación MVC con React, Vite, Node.js, Express y PostgreSQL, integrando consumo de APIs REST y sistema de autenticación.
+- **UI, pruebas y contenedorización:** Creación de componentes UI responsivos (Figma, HTML5/CSS3), pruebas unitarias con Vitest y contenedorización del entorno con Docker para despliegue reproducible.
+- **Código público:** [Backend](https://github.com/rodqrs/gestionaApiRender) | [Frontend](https://github.com/rodqrs/gestionaFrontRender)
 
-### 13. Captura 2026-06-16 111325
-![Captura 13](./assets/Captura%20de%20pantalla%202026-06-16%20111325.png)
+![GestionA - Vista 1](./assets/Captura%20de%20pantalla%202025-04-10%20163746.png)
+![GestionA - Vista 2](./assets/Captura%20de%20pantalla%202025-04-12%20093448.png)
+![GestionA - Vista 3](./assets/Captura%20de%20pantalla%202025-04-12%20094954.png)
 
-### 14. Captura 2026-06-16 111341
-![Captura 14](./assets/Captura%20de%20pantalla%202026-06-16%20111341.png)
+---
 
-### 15. Captura 2026-06-16 111354
-![Captura 15](./assets/Captura%20de%20pantalla%202026-06-16%20111354.png)
-
-### 16. Captura 2026-06-16 111404
-![Captura 16](./assets/Captura%20de%20pantalla%202026-06-16%20111404.png)
-
-### 17. Captura 2026-06-16 111419
-![Captura 17](./assets/Captura%20de%20pantalla%202026-06-16%20111419.png)
-
-### 18. Captura 2026-06-16 111503
-![Captura 18](./assets/Captura%20de%20pantalla%202026-06-16%20111503.png)
-
-### 19. Captura 2026-06-16 111514
-![Captura 19](./assets/Captura%20de%20pantalla%202026-06-16%20111514.png)
-
-### 20. Captura 2026-06-16 111652
-![Captura 20](./assets/Captura%20de%20pantalla%202026-06-16%20111652.png)
+## 3. Inteligencia Artificial y Automatización
+**2024 – 2026**  
+- **LLMs locales y prototipos funcionales:** Configuración y operación de modelos de lenguaje en entornos locales (**LM Studio** y **Ollama**) para desarrollo privado y eficiente, junto con prototipos ágiles como chatbots funcionales y un sistema para evaluar a estudiantes de colegio en diversas materias.
