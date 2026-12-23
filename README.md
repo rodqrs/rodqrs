@@ -13,27 +13,27 @@ Desarrollador Full Stack e Ingeniero de Sistemas en formación (8.° semestre), 
 ### AMS Elevated (Evolución de Timesheet)
 Ampliación de la base de Timesheet con módulos de gestión de incidentes, solicitudes de servicio, requerimientos y actividades, integrando tableros Kanban, monitoreo de SLA, bitácora de eventos e internacionalización (i18n).
 
-![AMS Elevated - Vista principal 1](./assets/Captura%20de%20pantalla%202026-06-16%20111122.png)
-![AMS Elevated - Vista principal 2](./assets/Captura%20de%20pantalla%202026-06-16%20111211.png)
+<img src="./assets/Captura%20de%20pantalla%202026-06-16%20111122.png" alt="AMS Elevated - Vista principal 1" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-06-16%20111211.png" alt="AMS Elevated - Vista principal 2" width="100%" />
 
 <details>
 <summary><b>Ver más capturas de AMS Elevated (14 vistas adicionales)</b></summary>
 <br/>
 
-![AMS Elevated 3](./assets/Captura%20de%20pantalla%202026-06-16%20111230%20(1).png)
-![AMS Elevated 4](./assets/Captura%20de%20pantalla%202026-06-16%20111239.png)
-![AMS Elevated 5](./assets/Captura%20de%20pantalla%202026-06-16%20111248.png)
-![AMS Elevated 6](./assets/Captura%20de%20pantalla%202026-06-16%20111255.png)
-![AMS Elevated 7](./assets/Captura%20de%20pantalla%202026-06-16%20111301.png)
-![AMS Elevated 8](./assets/Captura%20de%20pantalla%202026-06-16%20111320.png)
-![AMS Elevated 9](./assets/Captura%20de%20pantalla%202026-06-16%20111325.png)
-![AMS Elevated 10](./assets/Captura%20de%20pantalla%202026-06-16%20111341.png)
-![AMS Elevated 11](./assets/Captura%20de%20pantalla%202026-06-16%20111354.png)
-![AMS Elevated 12](./assets/Captura%20de%20pantalla%202026-06-16%20111404.png)
-![AMS Elevated 13](./assets/Captura%20de%20pantalla%202026-06-16%20111419.png)
-![AMS Elevated 14](./assets/Captura%20de%20pantalla%202026-06-16%20111503.png)
-![AMS Elevated 15](./assets/Captura%20de%20pantalla%202026-06-16%20111514.png)
-![AMS Elevated 16](./assets/Captura%20de%20pantalla%202026-06-16%20111652.png)
+<img src="./assets/Captura%20de%20pantalla%202026-06-16%20111230%20(1).png" alt="AMS Elevated 3" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-06-16%20111239.png" alt="AMS Elevated 4" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-06-16%20111248.png" alt="AMS Elevated 5" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-06-16%20111255.png" alt="AMS Elevated 6" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-06-16%20111301.png" alt="AMS Elevated 7" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-06-16%20111320.png" alt="AMS Elevated 8" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-06-16%20111325.png" alt="AMS Elevated 9" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-06-16%20111341.png" alt="AMS Elevated 10" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-06-16%20111354.png" alt="AMS Elevated 11" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-06-16%20111404.png" alt="AMS Elevated 12" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-06-16%20111419.png" alt="AMS Elevated 13" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-06-16%20111503.png" alt="AMS Elevated 14" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-06-16%20111514.png" alt="AMS Elevated 15" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-06-16%20111652.png" alt="AMS Elevated 16" width="100%" />
 
 </details>
 
@@ -56,9 +56,9 @@ Optimización de componentes frontend/backend y procedimientos almacenados en Ma
 - **UI, pruebas y contenedorización:** Creación de componentes UI responsivos (Figma, HTML5/CSS3), pruebas unitarias con Vitest y contenedorización del entorno con Docker para despliegue reproducible.
 - **Código público:** [Backend](https://github.com/rodqrs/gestionaApiRender) | [Frontend](https://github.com/rodqrs/gestionaFrontRender)
 
-![GestionA - Vista 1](./assets/Captura%20de%20pantalla%202025-04-12%20093448.png)
-![GestionA - Vista 2](./assets/Captura%20de%20pantalla%202025-04-10%20163746.png)
-![GestionA - Vista 3](./assets/Captura%20de%20pantalla%202025-04-12%20094954.png)
+<img src="./assets/Captura%20de%20pantalla%202025-04-12%20093448.png" alt="GestionA - Vista 1" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202025-04-10%20163746.png" alt="GestionA - Vista 2" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202025-04-12%20094954.png" alt="GestionA - Vista 3" width="100%" />
 
 ---
 
@@ -73,22 +73,22 @@ Optimización de componentes frontend/backend y procedimientos almacenados en Ma
 ### E-commerce Configurable
 Aplicación web personalizable que permite gestionar el catálogo (incluir nuevos productos), cambiar la paleta de colores y adaptar la apariencia de la tienda dinámicamente.
 
-![E-commerce Configurable](./assets/Captura%20de%20pantalla%202026-12-23%20093035.png)
+<img src="./assets/Captura%20de%20pantalla%202026-12-23%20093035.png" alt="E-commerce Configurable" width="100%" />
 
 ### E-commerce Personalizado (Hecho a medida)
 Desarrollo de una tienda en línea a medida diseñada según los requerimientos específicos del negocio y la identidad de marca.
 
-![E-commerce a medida 1](./assets/Captura%20de%20pantalla%202026-12-23%20093103.png)
-![E-commerce a medida 2](./assets/Captura%20de%20pantalla%202026-12-23%20093125.png)
-![E-commerce a medida 3](./assets/Captura%20de%20pantalla%202026-12-23%20093144.png)
-![E-commerce a medida 4](./assets/Captura%20de%20pantalla%202026-12-23%20093156.png)
+<img src="./assets/Captura%20de%20pantalla%202026-12-23%20093103.png" alt="E-commerce a medida 1" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-12-23%20093125.png" alt="E-commerce a medida 2" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-12-23%20093144.png" alt="E-commerce a medida 3" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-12-23%20093156.png" alt="E-commerce a medida 4" width="100%" />
 
 ---
 
 ## 5. Proyecto de Videojuego
 
-![Videojuego - Vista 1](./assets/Captura%20de%20pantalla%202026-12-23%20142455.png)
-![Videojuego - Vista 2](./assets/Captura%20de%20pantalla%202026-12-23%20142542.png)
-![Videojuego - Vista 3](./assets/Captura%20de%20pantalla%202026-12-23%20142732.png)
-![Videojuego - Vista 4](./assets/Captura%20de%20pantalla%202026-12-23%20142711.png)
-![Videojuego - Vista 5](./assets/Captura%20de%20pantalla%202026-12-23%20142829.png)
+<img src="./assets/Captura%20de%20pantalla%202026-12-23%20142455.png" alt="Videojuego - Vista 1" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-12-23%20142542.png" alt="Videojuego - Vista 2" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-12-23%20142732.png" alt="Videojuego - Vista 3" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-12-23%20142711.png" alt="Videojuego - Vista 4" width="100%" />
+<img src="./assets/Captura%20de%20pantalla%202026-12-23%20142829.png" alt="Videojuego - Vista 5" width="100%" />
