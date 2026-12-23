@@ -56,8 +56,8 @@ Optimización de componentes frontend/backend y procedimientos almacenados en Ma
 - **UI, pruebas y contenedorización:** Creación de componentes UI responsivos (Figma, HTML5/CSS3), pruebas unitarias con Vitest y contenedorización del entorno con Docker para despliegue reproducible.
 - **Código público:** [Backend](https://github.com/rodqrs/gestionaApiRender) | [Frontend](https://github.com/rodqrs/gestionaFrontRender)
 
-![GestionA - Vista 1](./assets/Captura%20de%20pantalla%202025-04-10%20163746.png)
-![GestionA - Vista 2](./assets/Captura%20de%20pantalla%202025-04-12%20093448.png)
+![GestionA - Vista 1](./assets/Captura%20de%20pantalla%202025-04-12%20093448.png)
+![GestionA - Vista 2](./assets/Captura%20de%20pantalla%202025-04-10%20163746.png)
 ![GestionA - Vista 3](./assets/Captura%20de%20pantalla%202025-04-12%20094954.png)
 
 ---
@@ -68,34 +68,27 @@ Optimización de componentes frontend/backend y procedimientos almacenados en Ma
 
 ---
 
-## 4. Vista previa temporal (Nuevas capturas por clasificar)
+## 4. Proyectos de E-commerce Realizados
 
-### 1. Captura 2026-12-23 093035
-![Nueva captura 1](./assets/Captura%20de%20pantalla%202026-12-23%20093035.png)
+### E-commerce Configurable
+Aplicación web personalizable que permite gestionar el catálogo (incluir nuevos productos), cambiar la paleta de colores y adaptar la apariencia de la tienda dinámicamente.
 
-### 2. Captura 2026-12-23 093103
-![Nueva captura 2](./assets/Captura%20de%20pantalla%202026-12-23%20093103.png)
+![E-commerce Configurable](./assets/Captura%20de%20pantalla%202026-12-23%20093035.png)
 
-### 3. Captura 2026-12-23 093125
-![Nueva captura 3](./assets/Captura%20de%20pantalla%202026-12-23%20093125.png)
+### E-commerce Personalizado (Hecho a medida)
+Desarrollo de una tienda en línea a medida diseñada según los requerimientos específicos del negocio y la identidad de marca.
 
-### 4. Captura 2026-12-23 093144
-![Nueva captura 4](./assets/Captura%20de%20pantalla%202026-12-23%20093144.png)
+![E-commerce a medida 1](./assets/Captura%20de%20pantalla%202026-12-23%20093103.png)
+![E-commerce a medida 2](./assets/Captura%20de%20pantalla%202026-12-23%20093125.png)
+![E-commerce a medida 3](./assets/Captura%20de%20pantalla%202026-12-23%20093144.png)
+![E-commerce a medida 4](./assets/Captura%20de%20pantalla%202026-12-23%20093156.png)
 
-### 5. Captura 2026-12-23 093156
-![Nueva captura 5](./assets/Captura%20de%20pantalla%202026-12-23%20093156.png)
+---
 
-### 6. Captura 2026-12-23 142455
-![Nueva captura 6](./assets/Captura%20de%20pantalla%202026-12-23%20142455.png)
+## 5. Proyecto de Videojuego
 
-### 7. Captura 2026-12-23 142542
-![Nueva captura 7](./assets/Captura%20de%20pantalla%202026-12-23%20142542.png)
-
-### 8. Captura 2026-12-23 142711
-![Nueva captura 8](./assets/Captura%20de%20pantalla%202026-12-23%20142711.png)
-
-### 9. Captura 2026-12-23 142732
-![Nueva captura 9](./assets/Captura%20de%20pantalla%202026-12-23%20142732.png)
-
-### 10. Captura 2026-12-23 142829
-![Nueva captura 10](./assets/Captura%20de%20pantalla%202026-12-23%20142829.png)
+![Videojuego - Vista 1](./assets/Captura%20de%20pantalla%202026-12-23%20142455.png)
+![Videojuego - Vista 2](./assets/Captura%20de%20pantalla%202026-12-23%20142542.png)
+![Videojuego - Vista 3](./assets/Captura%20de%20pantalla%202026-12-23%20142732.png)
+![Videojuego - Vista 4](./assets/Captura%20de%20pantalla%202026-12-23%20142711.png)
+![Videojuego - Vista 5](./assets/Captura%20de%20pantalla%202026-12-23%20142829.png)
