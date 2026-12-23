@@ -84,3 +84,18 @@ Optimización de componentes frontend/backend y procedimientos almacenados en Ma
 
 ### 5. Captura 2026-12-23 093156
 ![Nueva captura 5](./assets/Captura%20de%20pantalla%202026-12-23%20093156.png)
+
+### 6. Captura 2026-12-23 142455
+![Nueva captura 6](./assets/Captura%20de%20pantalla%202026-12-23%20142455.png)
+
+### 7. Captura 2026-12-23 142542
+![Nueva captura 7](./assets/Captura%20de%20pantalla%202026-12-23%20142542.png)
+
+### 8. Captura 2026-12-23 142711
+![Nueva captura 8](./assets/Captura%20de%20pantalla%202026-12-23%20142711.png)
+
+### 9. Captura 2026-12-23 142732
+![Nueva captura 9](./assets/Captura%20de%20pantalla%202026-12-23%20142732.png)
+
+### 10. Captura 2026-12-23 142829
+![Nueva captura 10](./assets/Captura%20de%20pantalla%202026-12-23%20142829.png)
